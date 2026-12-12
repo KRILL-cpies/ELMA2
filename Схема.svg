@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="840" viewBox="0 0 1140 840" role="img" aria-labelledby="title description">
+  <title id="title">Наблюдаемый процесс закупки</title>
+  <desc id="description">Схема 12 переходов между 10 активностями по 1000 завершённым заявкам. Регистрация ведёт к первичной проверке. После проверки возможны согласование руководителем или отклонение. Руководитель согласует заявку, отправляет на доработку с повторной проверкой, отклоняет или отменяет. После проверки бюджета исполнение возможно напрямую или через дополнительное согласование.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#435976"/>
+    </marker>
+    <marker id="return-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#865315"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #192d44; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle, .legend { font-size: 15px; fill: #435976; }
+      .box { fill: #fff; stroke: #879bb7; stroke-width: 1.5; rx: 12; }
+      .boundary { fill: #e8f1ff; stroke: #6381ab; }
+      .done { fill: #e0f4e7; stroke: #5b966e; }
+      .stop { fill: #f0edf5; stroke: #9584a8; }
+      .rework { fill: #fff2dd; stroke: #b3884c; }
+      .activity { font-weight: 600; font-size: 17px; text-anchor: middle; }
+      .count { font-size: 13px; text-anchor: middle; fill: #435976; }
+      .edge { stroke: #435976; stroke-width: 2; fill: none; marker-end: url(#arrow); stroke-linejoin: round; }
+      .loop { stroke: #865315; marker-end: url(#return-arrow); }
+      .label { font-size: 14px; fill: #304763; }
+      .loop-label { fill: #744814; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1140" height="840" fill="#f7f9fc"/>
+  <text class="title" x="30" y="42">Как выполняются заявки на закупку</text>
+  <text class="subtitle" x="30" y="68">1000 завершённых заявок · 10 активностей · 12 наблюдаемых переходов</text>
+
+  <g aria-label="Переходы">
+    <path class="edge" d="M490 146 V196"/>
+    <path class="edge" d="M490 248 V314"/>
+    <path class="edge" d="M645 216 H870"/>
+    <path class="edge" d="M645 322 H820 V236 H870"/>
+    <path class="edge" d="M645 349 H870"/>
+    <path class="edge loop" d="M335 340 H240"/>
+    <path class="edge loop" d="M135 314 V222 H335"/>
+    <path class="edge" d="M490 366 V445"/>
+    <path class="edge" d="M645 473 H870"/>
+    <path class="edge" d="M995 499 V595 H645"/>
+    <path class="edge" d="M490 497 V568"/>
+    <path class="edge" d="M490 620 V694"/>
+  </g>
+
+  <g aria-label="Активности">
+    <rect class="box boundary" x="335" y="94" width="310" height="52"/>
+    <text class="activity" x="490" y="116">Регистрация заявки</text>
+    <text class="count" x="490" y="135">1000 заявок · начало</text>
+    <rect class="box" x="335" y="196" width="310" height="52"/>
+    <text class="activity" x="490" y="218">Первичная проверка</text>
+    <text class="count" x="490" y="237">1000 заявок</text>
+    <rect class="box stop" x="870" y="196" width="250" height="52"/>
+    <text class="activity" x="995" y="218">Заявка отклонена</text>
+    <text class="count" x="995" y="237">63 заявки</text>
+    <rect class="box rework" x="30" y="314" width="210" height="52"/>
+    <text class="activity" x="135" y="336">Доработка заявки</text>
+    <text class="count" x="135" y="355">156 заявок</text>
+    <rect class="box" x="335" y="314" width="310" height="52"/>
+    <text class="activity" x="490" y="336">Согласование руководителем</text>
+    <text class="count" x="490" y="355">955 заявок</text>
+    <rect class="box stop" x="870" y="323" width="250" height="52"/>
+    <text class="activity" x="995" y="345">Заявка отменена</text>
+    <text class="count" x="995" y="364">26 заявок</text>
+    <rect class="box" x="335" y="445" width="310" height="52"/>
+    <text class="activity" x="490" y="467">Проверка бюджета</text>
+    <text class="count" x="490" y="486">911 заявок</text>
+    <rect class="box" x="870" y="447" width="250" height="52"/>
+    <text class="activity" x="995" y="469">Дополнительное согласование</text>
+    <text class="count" x="995" y="488">209 заявок</text>
+    <rect class="box" x="335" y="568" width="310" height="52"/>
+    <text class="activity" x="490" y="590">Исполнение закупки</text>
+    <text class="count" x="490" y="609">911 заявок</text>
+    <rect class="box done" x="335" y="694" width="310" height="52"/>
+    <text class="activity" x="490" y="716">Заявка выполнена</text>
+    <text class="count" x="490" y="735">911 заявок</text>
+  </g>
+
+  <g aria-label="Числа переходов и результаты">
+    <text class="label" x="507" y="178">1000</text>
+    <text class="label" x="507" y="284">accept · 1129</text>
+    <text class="label" x="675" y="208">reject · 45</text>
+    <text class="label" x="675" y="314">reject · 18</text>
+    <text class="label" x="675" y="370">cancel · 26</text>
+    <text class="label loop-label" x="247" y="332">return · 174</text>
+    <text class="label loop-label" x="154" y="214">174 · повторная проверка</text>
+    <text class="label" x="507" y="405">accept · 911</text>
+    <text class="label" x="675" y="464">209 · через директора</text>
+    <text class="label" x="675" y="587">209</text>
+    <text class="label" x="507" y="538">702 · напрямую</text>
+    <text class="label" x="507" y="663">911</text>
+  </g>
+
+  <path d="M30 770 H1110" stroke="#d3dce7"/>
+  <text class="legend" x="30" y="798">В блоке указано число уникальных заявок, на стрелке - число переходов с учётом повторов.</text>
+  <text class="legend" x="30" y="820">accept, reject, return, cancel - значения Result у исходного действия. Оранжевым показан цикл доработки.</text>
+</svg>
